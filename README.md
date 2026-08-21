@@ -6,7 +6,7 @@
 Rundt 1500 spørsmål–svar-kort som dekker alle læringsmålene for [Nasjonal deleksamen i anatomi, fysiologi og biokjemi (AFB)](https://www.nokut.no/utdanningskvalitet/nasjonal-deleksamen/nasjonal-deleksamen-i-anatomi-fysiologi-og-biokjemi-afb/), som alle sykepleiestudenter i Norge tar i første semester. Kortene er laget av undervisere, er gratis å bruke, og brukes i Anki – et program som tester deg på kortene med stadig lengre mellomrom, slik at du husker stoffet til eksamen og videre ut i praksis. I et landsomfattende eksperiment med 799 førsteårsstudenter gjorde studentene som brukte kortene det klart bedre på eksamen, og de hadde nesten tre ganger så høy sannsynlighet for å bestå (Ingebrigtsen et al., 2025).
 
 **Last ned kortene (alltid nyeste versjon):**
-<https://github.com/Psykt47/afb/releases/latest/download/afb-nasjonal-deleksamen.apkg>
+<https://github.com/Psykt47/afb/raw/main/afb-nasjonal-deleksamen.apkg>
 
 ## Slik kommer du i gang
 
@@ -57,7 +57,7 @@ Feil i kort eller forslag til forbedringer kan meldes under [Issues](https://git
 
 ## English summary
 
-About 1,500 teacher-made question–answer flashcards in Norwegian for Anki, covering the learning objectives of the national exam in anatomy, physiology, and biochemistry that all first-year nursing students in Norway take. Direct download of the latest version: <https://github.com/Psykt47/afb/releases/latest/download/afb-nasjonal-deleksamen.apkg>. A tab-separated text export is included. In a nationwide quasi-experiment with 799 first-year nursing students at 19 campuses, students who used the cards outperformed non-users on the final exam (d = 0.42) and were nearly three times as likely to pass. Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+About 1,500 teacher-made question–answer flashcards in Norwegian for Anki, covering the learning objectives of the national exam in anatomy, physiology, and biochemistry that all first-year nursing students in Norway take. Direct download of the latest version: <https://github.com/Psykt47/afb/raw/main/afb-nasjonal-deleksamen.apkg>. A tab-separated text export is included. In a nationwide quasi-experiment with 799 first-year nursing students at 19 campuses, students who used the cards outperformed non-users on the final exam (d = 0.42) and were nearly three times as likely to pass. Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 > Ingebrigtsen, M., & Miland, Å. O. (2026). *Anki-kortstokk til Nasjonal deleksamen i anatomi, fysiologi og biokjemi (AFB)* [Anki flashcard deck for the Norwegian national exam in anatomy, physiology, and biochemistry] (Version 1.1). Zenodo. https://doi.org/10.5281/zenodo.22042558
 
