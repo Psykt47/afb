@@ -2,8 +2,6 @@
 # GitHub reads this file to show a "Cite this repository" button.
 # Zenodo reads it to fill in title, creators, and license when a release is archived.
 #
-# Before publishing, replace 10.5281/zenodo.XXXXXXX with the concept DOI Zenodo
-# assigns after the first archived release. ORCID lines are optional: fill in or delete.
 
 cff-version: 1.2.0
 message: "If you use this flashcard deck, please cite it using the metadata below, and consider also citing the study that documents its effect (see references)."
@@ -29,14 +27,14 @@ authors:
     affiliation: "OsloMet – Oslo Metropolitan University"
     # orcid: "https://orcid.org/0000-0000-0000-0000"
 version: "1.1"
-date-released: 2026-08-20
+date-released: 2026-08-21
 license: CC-BY-NC-SA-4.0
 repository-code: "https://github.com/Psykt47/afb"
 url: "https://github.com/Psykt47/afb"
-doi: 10.5281/zenodo.XXXXXXX
+doi: 10.5281/zenodo.22042558
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.XXXXXXX
+    value: 10.5281/zenodo.22042558
     description: "Concept DOI for all versions; always resolves to the latest release."
 keywords:
   - Anki
