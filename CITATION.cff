@@ -1,0 +1,68 @@
+# Citation metadata in Citation File Format (https://citation-file-format.github.io/)
+# GitHub reads this file to show a "Cite this repository" button.
+# Zenodo reads it to fill in title, creators, and license when a release is archived.
+#
+# Before publishing, replace 10.5281/zenodo.XXXXXXX with the concept DOI Zenodo
+# assigns after the first archived release. ORCID lines are optional: fill in or delete.
+
+cff-version: 1.2.0
+message: "If you use this flashcard deck, please cite it using the metadata below, and consider also citing the study that documents its effect (see references)."
+type: dataset
+title: "Anki-kortstokk til Nasjonal deleksamen i anatomi, fysiologi og biokjemi (AFB)"
+abstract: >-
+  Rundt 1500 spørsmål–svar-kort for Anki som dekker læringsmålene for Nasjonal
+  deleksamen i anatomi, fysiologi og biokjemi for sykepleiestudenter. Kortene er
+  laget av undervisere og ble prøvd ut i et landsomfattende kvasieksperiment med
+  799 førsteårsstudenter (Ingebrigtsen et al., 2025).
+  — About 1,500 teacher-made question–answer flashcards in Norwegian for Anki,
+  covering the learning objectives of the Norwegian national exam in anatomy,
+  physiology, and biochemistry for nursing students. Tested in a nationwide
+  quasi-experiment with 799 first-year nursing students (Ingebrigtsen et al.,
+  2025). Distributed as an Anki package (.apkg) and a tab-separated text file.
+authors:
+  - family-names: Ingebrigtsen
+    given-names: Magnus
+    affiliation: "UiT – The Arctic University of Norway"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: Miland
+    given-names: Åshild Odden
+    affiliation: "OsloMet – Oslo Metropolitan University"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+version: "1.1"
+date-released: 2026-08-20
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/Psykt47/afb"
+url: "https://github.com/Psykt47/afb"
+doi: 10.5281/zenodo.XXXXXXX
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.XXXXXXX
+    description: "Concept DOI for all versions; always resolves to the latest release."
+keywords:
+  - Anki
+  - flashcards
+  - spaced retrieval practice
+  - anatomi
+  - fysiologi
+  - biokjemi
+  - sykepleierutdanning
+  - nursing education
+  - Nasjonal deleksamen
+references:
+  - type: article
+    authors:
+      - family-names: Ingebrigtsen
+        given-names: Magnus
+      - family-names: Miland
+        given-names: Åshild Odden
+      - family-names: Bastesen
+        given-names: Jarle
+      - family-names: Sæle
+        given-names: Rannveig Grøm
+    title: "Effective, scalable, and low cost: The use of teacher-made digital flashcards improves student learning"
+    journal: "Applied Cognitive Psychology"
+    volume: 39
+    issue: 4
+    year: 2025
+    doi: 10.1002/acp.70086
+    notes: "Article e70086. Documents the effect of this flashcard deck in a nationwide quasi-experiment."
